@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title> Core Academy</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>📚 Core Academy</h1>
+</header>
+
+<section class="dashboard">
+    <div class="card">
+        <h2>Disciplinas</h2>
+        <p>5 Matérias</p>
+    </div>
+
+    <div class="card">
+        <h2>Tarefas</h2>
+        <p id="contador">0 Pendentes</p>
+    </div>
+</section>
+
+<section class="tarefas">
+    <h2>Minhas Tarefas</h2>
+
+    <input type="text" id="novaTarefa" placeholder="Digite uma tarefa">
+
+    <button onclick="adicionarTarefa()">
+        Adicionar
+    </button>
+
+    <ul id="listaTarefas"></ul>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
+<div class="progresso">
+    <div id="barra"></div>
+</div>
+
+<p id="status">0% concluído</p>
+
+<select id="filtro" onchange="filtrarTarefas()">
+    <option value="todas">Todas</option>
+    <option value="pendentes">Pendentes</option>
+    <option value="concluidas">Concluídas</option>
+</select>
+
+<h3 id="relogio"></h3>
